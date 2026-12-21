@@ -2,6 +2,8 @@
 //! 把电脑系统声音通过虚拟声卡（VB-CABLE / Voicemeeter）路由成麦克风输入。
 //! 纯 Rust + egui，Windows 便携单文件。
 
+#![windows_subsystem = "windows"]
+
 mod audio;
 mod devices;
 

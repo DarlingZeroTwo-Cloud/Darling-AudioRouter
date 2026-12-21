@@ -1,6 +1,6 @@
 [package]
 name = "darling-audiorouter"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Darling AudioRouter - 把电脑声音通过虚拟声卡路由成麦克风输入（Windows 便携版）"
 license = "MIT"
